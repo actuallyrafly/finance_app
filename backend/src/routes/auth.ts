@@ -95,7 +95,7 @@ authRouter.get("/me", requireAuth, (req, res)=> {
     return res.json(res.locals.user);
 });
 
-authRouter.post("logout", async (req, res)=> {
+authRouter.post("/logout", async (req, res)=> {
     const sid = req.cookies?.sid;
 
     try{
